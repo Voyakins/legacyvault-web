@@ -3,3 +3,15 @@
 @media(max-width:1050px){.sidebar{width:225px}.content{padding:32px 27px}.topbar{padding:0 27px}.footer{padding:0 27px}.quick-actions{grid-template-columns:1fr}.quick-actions button{padding:9px}.quick-actions small{font-size:9px}}
 @media(max-width:760px){.sidebar{position:fixed;left:-270px;top:0;bottom:0;width:260px;transition:left .25s;box-shadow:10px 0 40px rgba(0,0,0,.08)}.sidebar.sidebar-open{left:0}.mobile-close{display:grid;margin-left:auto;border:0;background:none;color:#687780}.scrim{display:block;position:fixed;inset:0;background:rgba(14,28,39,.35);border:0;z-index:4}.mobile-menu{display:grid}.topbar{height:60px;padding:0 17px}.top-left{display:flex;align-items:center;gap:10px}.top-actions{gap:9px}.demo-pill{font-size:0;padding:8px}.demo-pill i{margin:0}.notification{display:none}.content{padding:27px 17px 35px}.welcome-row{align-items:flex-start;flex-direction:column}.welcome-row h1,.section-page h1{font-size:24px}.welcome-row .primary-button{width:100%}.privacy-banner{align-items:flex-start}.secure-tag{display:none}.stats-grid{grid-template-columns:repeat(2,1fr);gap:9px}.stat-card{padding:12px}.content-grid,.bottom-grid{grid-template-columns:1fr}.checkin-body{gap:8px}.checkin-art{width:104px;height:104px}.heart-circle{height:55px;width:55px}.checkin-copy p{font-size:9px}.quick-actions{grid-template-columns:1fr}.quick-actions button{padding:11px}.footer{padding:0 17px;font-size:8px}.footer span:last-child{display:none}.panel{padding:15px}.section-panel{padding:20px}.breadcrumb{font-size:10px}}
 @media(max-width:380px){.checkin-art{width:80px;height:80px}.checkin-copy h3{font-size:12px}.checkin-copy .primary-button{font-size:9px;padding:8px}.stats-grid{gap:7px}.stat-top{font-size:9px}}
+/* --- LEGACYVAULT PREMIUM: Navy + Gold --- */
+.sidebar{ background:#0F2040 !important; border-right:1px solid rgba(201,162,39,.35); }
+.sidebar .nav-link.active{ background:rgba(201,162,39,.18) !important; border-left:3px solid #C9A227; color:#fff !important; }
+.brand-mark{ background:linear-gradient(135deg,#C9A227,#E8C766) !important; color:#0F2040 !important; }
+.primary-button{ background:linear-gradient(135deg,#C9A227,#E8C766) !important; color:#0F2040 !important; font-weight:800; box-shadow:0 10px 25px rgba(201,162,39,.35); border:none; }
+.welcome-row h1 em{ color:#C9A227; font-style:normal; }
+.eyebrow{ color:#C9A227 !important; font-weight:800; }
+.stat-card, .panel{ box-shadow:0 12px 30px rgba(15,32,64,.07); border-radius:18px; }
+.progress-track span{ background:linear-gradient(90deg,#C9A227,#E8C766) !important; }
+.quote-card{ background:linear-gradient(135deg,#0F2040,#162E5B) !important; border:1px solid rgba(201,162,39,.4); }
+.quote-decoration{ color:#C9A227 !important; opacity:.9; }
+.privacy-banner{ border:1px solid rgba(201,162,39,.4); background:#FFFDF5; }
