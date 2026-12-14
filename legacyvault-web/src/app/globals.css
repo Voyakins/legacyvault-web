@@ -15,3 +15,11 @@
 .quote-card{ background:linear-gradient(135deg,#0F2040,#162E5B) !important; border:1px solid rgba(201,162,39,.4); }
 .quote-decoration{ color:#C9A227 !important; opacity:.9; }
 .privacy-banner{ border:1px solid rgba(201,162,39,.4); background:#FFFDF5; }
+/* --- MOBILE PREMIUM --- */
+@media (max-width: 768px){
+  .welcome-row{ flex-direction:column; align-items:flex-start !important; gap:16px; }
+  .welcome-row h1{ font-size:1.9rem !important; line-height:1.15; }
+  .primary-button{ width:100%; justify-content:center; padding:14px; }
+  .stats-grid{ grid-template-columns:1fr 1fr !important; gap:12px; }
+  .content-grid, .bottom-grid{ grid-template-columns:1fr !important; }
+  .quote-card{ padding:24
